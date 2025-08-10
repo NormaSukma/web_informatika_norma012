@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Registrasi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e6f0fa; /* Biru muda */
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .register-container {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            width: 350px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0d47a1; /* Biru tua */
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="number"],
+        input[type="date"],
+        input[type="color"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        input[type="file"] {
+            margin-top: 5px;
+        }
+
+        .radio-group,
+        .checkbox-group {
+            margin-top: 5px;
+        }
+
+        button {
+            background-color: #1565C0;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #1976D2;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="register-container">
+        <h1>Form Registrasi</h1>
+        <form>
+            <label>Nama Lengkap:</label>
+            <input type="text" name="nama">
+
+            <label>Email:</label>
+            <input type="email" name="email">
+
+            <label>Password:</label>
+            <input type="password" name="password">
+
+            <label>Umur:</label>
+            <input type="number" name="umur">
+
+            <label>Tanggal Lahir:</label>
+            <input type="date" name="tanggal">
+
+            <label>Warna Favorit:</label>
+            <input type="color" name="warna">
+
+            <label>Upload Foto Profil:</label>
+            <input type="file" name="foto">
+
+            <label>Jenis Kelamin:</label>
+            <div class="radio-group">
+                <input type="radio" name="gender" value="Laki-laki"> Laki-laki
+                <input type="radio" name="gender" value="Perempuan"> Perempuan
+            </div>
+
+            <label>Hobi:</label>
+            <div class="checkbox-group">
+                <input type="checkbox" name="hobi" value="Membaca"> Membaca
+                <input type="checkbox" name="hobi" value="Traveling"> Traveling
+                <input type="checkbox" name="hobi" value="Olahraga"> Olahraga
+            </div>
+
+            <label>Negara:</label>
+            <select name="negara">
+                <option>Indonesia</option>
+                <option>Malaysia</option>
+                <option>Singapura</option>
+                <option>Thailand</option>
+            </select>
+
+            <label>Biografi Singkat Anda:</label>
+            <textarea name="bio" rows="3"></textarea>
+
+            <button type="submit">Daftar</button>
+        </form>
+    </div>
+
+</body>
+</html>
